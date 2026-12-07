@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası — ALÂ</title>
+<meta name="description" content="ALÂ uygulamasının gizlilik politikası: hangi verilerin neden ve nerede saklandığı.">
+<meta name="theme-color" content="#0B1424">
+<link rel="icon" href="/favicon.ico">
+<style>
+  :root { --gece:#0B1424; --gece2:#12203A; --altin:#D4B26A; --krem:#F5EDDC; --soluk:rgba(245,237,220,.68); }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--gece); color:var(--krem); font:17px/1.65 Georgia, "Times New Roman", serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 56px 22px 80px; }
+  h1 { font-weight: 600; font-size: 34px; line-height:1.2; margin: 0 0 6px; color: var(--altin); }
+  h2 { font-size: 20px; margin: 36px 0 8px; color: var(--altin); font-weight: 600; }
+  p, li { color: var(--krem); }
+  .tarih { color: var(--soluk); font-size: 15px; margin-bottom: 28px; }
+  .ozet { border: 1px solid rgba(212,178,106,.35); background: var(--gece2); border-radius: 14px; padding: 16px 20px; }
+  .ozet ul { margin: 6px 0 0; padding-left: 20px; }
+  a { color: var(--altin); }
+  footer { margin-top: 48px; color: var(--soluk); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Gizlilik Politikası</h1>
+  <p class="tarih">ALÂ · Son güncelleme: 3 Aralık 2026</p>
+
+  <div class="ozet">
+    <strong>Kısaca:</strong>
+    <ul>
+      <li>Uygulamayı kullanmak için e-posta, Google ya da Apple hesabınla giriş yaparsın.</li>
+      <li>Profil bilgilerin ve ilerlemen, telefon değiştirsen de kaybolmasın diye hesabına bağlı olarak saklanır; yalnızca sen erişebilirsin.</li>
+      <li>Reklam, analitik ve takip aracı yoktur; bilgilerin satılmaz ya da paylaşılmaz.</li>
+      <li>Konumun hiçbir yere gönderilmez; hatırlatmalar cihazının kendi bildirimleridir.</li>
+      <li>Hesabını ve bütün verilerini uygulamanın içinden istediğin an silebilirsin.</li>
+    </ul>
+  </div>
+
+  <h2>1. Hangi bilgiler toplanır?</h2>
+  <ul>
+    <li><strong>Hesap bilgileri:</strong> e-posta adresin. Google ya da Apple ile giriş yaparsan bu hizmetlerin bize ilettiği e-posta adresin ve hesap kimliğin. Apple ile girişte e-postanı gizlemeyi seçersen Apple’ın verdiği aracı adres kullanılır. Şifren bizde görünmez; giriş hizmeti tarafından güvenli biçimde saklanır.</li>
+    <li><strong>Profil bilgileri:</strong> ilk açılışta girdiğin adın (ya da takma adın), yaş aralığın (18 altıysa okul kademesi), cinsiyetin, seviyen, dil tercihin, seçtiğin şehir ve namaz vakti hesaplama yöntemi.</li>
+    <li><strong>Kullanım kayıtların:</strong> açtığın kapılar, tamamladığın görevler, namaz, Kur’an, zikir, oruç ve sadaka işaretlerin, takip ettiğin alışkanlıklar, cevapların, serin, puanın ve hatırlatma saatin.</li>
+    <li><strong>Geri bildirim (isteğe bağlı):</strong> bir günün sonundaki “Beğendim / Beğenmedim” oyun ya da “Bildir” ile gönderdiğin not. Yalnızca gün numarası, seviye ve yaş grubuyla birlikte <strong>hesabına bağlanmadan</strong> saklanır; adın, e-postan ya da ilerlemen eklenmez. Çocuk modunda not gönderilmez, yalnızca oy kaydedilir.</li>
+  </ul>
+  <p>Bu bilgileri yalnızca uygulamanın çalışması, ilerlemenin saklanması ve farklı cihazlarda devam edebilmen için kullanırız.</p>
+
+  <h2>2. Bu bilgiler nerede saklanır?</h2>
+  <p>Bilgilerin Google’ın <strong>Firebase</strong> hizmetinde (giriş için Firebase Authentication, veriler için Cloud Firestore, Avrupa veri merkezi) hesabına bağlı olarak saklanır. Erişim kuralları gereği her kullanıcı yalnızca kendi kaydını okuyup değiştirebilir. Uygulama hızlı açılsın ve internetsiz de çalışsın diye bir kopya cihazında da tutulur.</p>
+  <p>Uygulamanın geliştiricisi, destek ve hata giderme amacıyla Firebase yönetim panelinden kayıtlara erişebilir; bu erişim bu amaçlar dışında kullanılmaz.</p>
+
+  <h2>3. Konum</h2>
+  <p>Namaz vakitlerini bulunduğun yere göre hesaplamak için konum iznini verirsen konumun cihazında bir kez kullanılır ve en yakın şehir seçilir. Hassas konumun hiçbir yere gönderilmez; yalnızca seçilen şehrin adı ve yaklaşık koordinatı profilinle birlikte saklanır.</p>
+
+  <h2>4. Analitik, reklam, üçüncü taraflar</h2>
+  <p>Uygulamada reklam, analitik, kullanım takibi ya da çökme raporu gönderen bir araç bulunmaz. Bilgilerin satılmaz ve reklam amacıyla paylaşılmaz. Verilerin yalnızca hizmeti sağlayan altyapı sağlayıcılarında (Google Firebase; giriş için seçersen Google ya da Apple) işlenir.</p>
+  <p>Bu sayfa ve web sürümü Firebase Hosting üzerinden yayınlanır. Barındırma hizmeti, her web sitesinde olduğu gibi, sayfayı sunarken IP adresi ve tarayıcı türü gibi standart teknik kayıtları kendi politikası çerçevesinde kısa süreliğine tutabilir.</p>
+
+  <h2>5. Bildirimler</h2>
+  <p>Açtığın hatırlatmalar (günün kutusu, namaz vakitleri, sahur ve iftar, kandil akşamları, seri hatırlatması) cihazında yerel bildirim olarak planlanır; bir sunucudan gönderilmez. Vakitler seçtiğin şehre göre cihazında hesaplanır. Hatırlatmayı uygulamanın içinden ya da cihaz ayarlarından istediğin zaman kapatabilirsin.</p>
+
+  <h2>5a. Gruplar (isteğe bağlı)</h2>
+  <p>İstersen bir grup kurabilir ya da bir kodla bir gruba katılabilirsin. Grubun diğer üyeleri yalnızca grupta kullandığın <strong>takma adı</strong>, hangi günler uygulamaya uğradığını (gün numaraları) ve tamamladığın görev sayısını görür. Defterin, notların, namaz ve ibadet ayrıntıların, adın soyadın ve e-postan grupla paylaşılmaz. Gruptan istediğin zaman ayrılabilirsin; ayrıldığında gruptaki kaydın silinir. Grubu kuran kişi, istemediği bir üyeyi gruptan çıkarabilir. 18 yaş altındaki kullanıcılar bir gruba yalnızca velilerinin ya da öğretmenlerinin izniyle katılabilir; katılırken bu izni onaylarlar.</p>
+
+  <h2>6. Verilerini silmek</h2>
+  <p>Uygulamada <strong>Yolculuk → Hesap → “Hesabımı sil”</strong> adımıyla hesabını ve bütün kayıtlarını kalıcı olarak silebilirsin. Silme işlemi sunucudaki kaydı, katıldığın gruplardaki kaydını ve cihazdaki kopyayı kaldırır ve geri alınamaz. Apple ile giriş yaptıysan uygulamanın Apple hesabına erişimi de iptal edilir. Uygulamaya erişemiyorsan aşağıdaki adrese yazarak silme talebinde bulunabilirsin.</p>
+  <p>Yalnızca ilerlemeni sıfırlamak istersen “İlerlememi sıfırla” seçeneğini kullanabilirsin; hesabın açık kalır.</p>
+
+  <h2>7. Çocuklar</h2>
+  <p>Uygulamada 18 yaş altı için sade bir çocuk modu vardır. 18 yaş altındaki kullanıcıların uygulamayı <strong>bir ebeveyn ya da velinin izni ve rehberliğinde</strong> kullanması gerekir. Çocuklardan uygulamanın çalışması için gerekenden fazla bilgi istenmez ve hiçbir bilgi reklam ya da takip için kullanılmaz. Bir çocuğun bilgilerinin silinmesini istersen bize yazabilirsin.</p>
+
+  <h2>8. KVKK</h2>
+  <p>6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında: Kişisel verilerin, sözleşmenin kurulması ve ifası (uygulama hizmetinin sunulması) hukuki sebebine dayanarak yukarıda sayılan amaçlarla işlenir. Veriler, hizmet sağlayıcımız Google Firebase aracılığıyla yurt dışındaki (Avrupa) sunucularda saklanır. KVKK’nın 11. maddesi uyarınca verilerine erişme, düzeltilmesini ya da silinmesini isteme ve diğer haklarını kullanmak için aşağıdaki adresten bize ulaşabilirsin.</p>
+
+  <h2>9. Değişiklikler</h2>
+  <p>Bu politika güncellenebilir; önemli değişiklikler uygulama içinde duyurulur. Sayfanın başındaki tarih son güncellemeyi gösterir.</p>
+
+  <h2>10. İletişim</h2>
+  <p>Sorular ve talepler için: <a href="mailto:devdesteklafcir@gmail.com">devdesteklafcir@gmail.com</a></p>
+
+  <footer>ALÂ · <a href="/kosullar">Kullanım Koşulları</a></footer>
+</main>
+</body>
+</html>
